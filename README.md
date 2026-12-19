@@ -171,10 +171,8 @@ cron(0 9 * * ? *)
 
 **Payload:**
 
-~~~json
-{
-    "action": "start"
-}
+~~~
+Use the ec2-start script
 ~~~
 
 ### Schedule 2: Stop Development Instances
@@ -195,10 +193,8 @@ cron(0 17 * * ? *)
 
 **Payload:**
 
-~~~json
-{
-    "action": "stop"
-}
+~~~
+use the ec2-stop script
 ~~~
 
 Both schedules invoke the same Lambda function with different actions.
